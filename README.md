@@ -1,5 +1,8 @@
 # aoc-2026
+
 Advent of Code, 2026, Dart, Human, No AI
+
+[Advent of Code](https://adventofcode.com/2026).
 
 ## Setup
 
@@ -10,4 +13,5 @@ Then run `dart run bin/aoc_2026.dart --day X` to get the solution for that day.
 
 ## Solutions (not answers)
 
-- Day 1: [`lib/days/day1.dart`](lib/days/day1.dart) ★★
+- [Day 1](https://adventofcode.com/2026/day/1): [`lib/days/day1.dart`](lib/days/day1.dart) ★★
+  - Test (example data): [`test/days/day1_test.dart`](test/days/day1_test.dart)
