@@ -16,15 +16,15 @@ class Day1 extends Puzzle<int> {
   }
 
   List<int> topN(int n) {
-    final sortedIds = _idCounts.entries.toList()
+    final sortedIds = _idCounts.entries.toList(growable: false)
       ..sort((a, b) => b.value.compareTo(a.value));
-    return sortedIds.take(n).map((entry) => entry.key).toList();
+    return sortedIds.take(n).map((entry) => entry.key).toList(growable: false);
   }
 
   List<int> bottomN(int n) {
-    final sortedIds = _idCounts.entries.toList()
+    final sortedIds = _idCounts.entries.toList(growable: false)
       ..sort((a, b) => a.value.compareTo(b.value));
-    return sortedIds.take(n).map((entry) => entry.key).toList();
+    return sortedIds.take(n).map((entry) => entry.key).toList(growable: false);
   }
 
   @override
