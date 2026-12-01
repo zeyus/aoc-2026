@@ -1,6 +1,7 @@
+import 'package:aoc_2026/util/aoc.dart';
 import 'package:args/args.dart';
 
-import '../lib/util/aoc.dart';
+import 'package:aoc_2026/index.dart';
 
 const String version = '0.0.1';
 
@@ -18,6 +19,7 @@ ArgParser buildParser() {
       negatable: false,
       help: 'Show additional command output.',
     )
+    ..addOption('day', abbr: 'd', help: 'Which puzzle?', valueHelp: 'day')
     ..addFlag('version', negatable: false, help: 'Print the tool version.');
 }
 
@@ -45,8 +47,23 @@ void main(List<String> arguments) {
       verbose = true;
     }
 
-    // Act on the arguments provided.
-    print('Positional arguments: ${results.rest}');
+    if (results.wasParsed('day')) {
+      final day = int.tryParse(results['day'] as String);
+      if (day == null) {
+        throw FormatException('Invalid day: ${results['day']}');
+      }
+      final puzzle = getDay(day);
+      final dataLoader = DataLoader('data', puzzle);
+      final rawData = dataLoader.loadRawData();
+      puzzle.parse(rawData);
+      for (int part = 1; part <= puzzle.parts; part++) {
+        final solution = puzzle.solve(part);
+        print('Solution for day $day, part $part: $solution');
+      }
+    } else {
+      throw FormatException('Missing required option: --day');
+    }
+
     if (verbose) {
       print('[VERBOSE] All arguments: ${results.arguments}');
     }
