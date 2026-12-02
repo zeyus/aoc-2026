@@ -15,3 +15,7 @@ Then run `dart run bin/aoc_2026.dart --day X` to get the solution for that day.
 
 - [Day 1](https://adventofcode.com/2026/day/1): [`lib/days/day1.dart`](lib/days/day1.dart) ★★
   - Test (example data): [`test/days/day1_test.dart`](test/days/day1_test.dart)
+- [Day 2](https://adventofcode.com/2026/day/2): [`lib/days/day2.dart`](lib/days/day2.dart) ★★
+  - Test (example data): [`test/days/day2_test.dart`](test/days/day2_test.dart)
+
+Happy coding :)

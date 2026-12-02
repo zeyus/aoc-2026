@@ -1,6 +1,7 @@
 import 'package:aoc_2026/util/aoc.dart';
 
 class Day1 extends Puzzle<int> {
+  // https://adventofcode.com/2026/day/1
   final Map<int, int> _idCounts = {};
 
   Day1() : super(1, 2026);

@@ -1,11 +1,14 @@
 import 'package:aoc_2026/util/aoc.dart';
 
 import 'days/day1.dart';
+import 'days/day2.dart';
 
 Puzzle getDay(int day) {
   switch (day) {
     case 1:
       return Day1();
+    case 2:
+      return Day2();
     default:
       throw Exception('Puzzle for day $day is not implemented.');
   }
