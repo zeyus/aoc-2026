@@ -30,7 +30,7 @@ class Day4 extends Puzzle<int> {
     6: 'v',
   };
 
-  Day4() : super(1, 2026);
+  Day4() : super(4, 2026);
 
   @override
   void parse(List<String> data) {

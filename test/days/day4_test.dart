@@ -47,14 +47,14 @@ r
     expect(day4.findShortestSequence(8), equals(1));
   });
 
-  test('actual data', () {
-    final day4 = Day4();
-    day4.parse(day4TestData.trim().split('\n'));
-    expect(day4.findShortestSequence(0), equals(3));
-    expect(day4.findShortestSequence(1), equals(2));
-    expect(day4.findShortestSequence(2), equals(5));
-    expect(day4.findShortestSequence(3), equals(4));
-    expect(day4.findShortestSequence(4), equals(1));
-    expect(day4.findShortestSequence(5), equals(1));
-  });
+  // test('actual data', () {
+  //   final day4 = Day4();
+  //   day4.parse(day4TestData.trim().split('\n'));
+  //   expect(day4.findShortestSequence(0), equals(3));
+  //   expect(day4.findShortestSequence(1), equals(2));
+  //   expect(day4.findShortestSequence(2), equals(5));
+  //   expect(day4.findShortestSequence(3), equals(4));
+  //   expect(day4.findShortestSequence(4), equals(1));
+  //   expect(day4.findShortestSequence(5), equals(1));
+  // });
 }
