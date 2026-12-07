@@ -19,8 +19,11 @@ Then run `dart run bin/aoc_2026.dart --day X` to get the solution for that day.
   - Test (example data): [`test/days/day2_test.dart`](test/days/day2_test.dart)
 - [Day 3](https://adventofcode.com/2026/day/3): [`lib/days/day3.dart`](lib/days/day3.dart) ★★
   - Test (example data): [`test/days/day3_test.dart`](test/days/day3_test.dart)
-- ...
-- [Day 6](https://adventofcode.com/2026/day/5): [`lib/days/day6.dart`](lib/days/day6.dart) ★
+- [Day 4](https://adventofcode.com/2026/day/4): [`lib/days/day4.dart`](lib/days/day4.dart) ★★
+  - Test (example data): [`test/days/day4_test.dart`](test/days/day4_test.dart)
+- [Day 5](https://adventofcode.com/2026/day/5): [`lib/days/day5.dart`](lib/days/day5.dart) ★★
+  - Test (example data): [`test/days/day5_test.dart`](test/days/day5_test.dart)
+- [Day 6](https://adventofcode.com/2026/day/6): [`lib/days/day6.dart`](lib/days/day6.dart) ★
   - Test (example data): [`test/days/day6_test.dart`](test/days/day6_test.dart)
   - Part 2 not started yet.
 

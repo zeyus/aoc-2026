@@ -10,6 +10,23 @@ o??v???y
 ??b?????
 ???
 ''';
+
+  final String day4TestData2 = '''
+rro??
+?g
+?g???
+??r?????
+??g?
+??
+yy?v?o
+???v
+b?g??
+?y??v?or
+????r?o
+??
+?????
+?r??v?r
+''';
   final String day4TestDataEdges = '''
 ???
 ?????
@@ -47,14 +64,21 @@ r
     expect(day4.findShortestSequence(8), equals(1));
   });
 
-  // test('actual data', () {
-  //   final day4 = Day4();
-  //   day4.parse(day4TestData.trim().split('\n'));
-  //   expect(day4.findShortestSequence(0), equals(3));
-  //   expect(day4.findShortestSequence(1), equals(2));
-  //   expect(day4.findShortestSequence(2), equals(5));
-  //   expect(day4.findShortestSequence(3), equals(4));
-  //   expect(day4.findShortestSequence(4), equals(1));
-  //   expect(day4.findShortestSequence(5), equals(1));
-  // });
+  test('actual data', () {
+    final day4 = Day4();
+    day4.parse(day4TestData.trim().split('\n'));
+    expect(day4.findShortestSequence(0), equals(3));
+    expect(day4.findShortestSequence(1), equals(2));
+    expect(day4.findShortestSequence(2), equals(5));
+    expect(day4.findShortestSequence(3), equals(4));
+    expect(day4.findShortestSequence(4), equals(1));
+    expect(day4.findShortestSequence(5), equals(1));
+  });
+
+  test('actual data (pt2)', () {
+    final day4 = Day4();
+    day4.parse(day4TestData2.trim().split('\n'));
+    final result = day4.solve(2);
+    expect(result, equals(16));
+  });
 }
