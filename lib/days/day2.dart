@@ -47,7 +47,7 @@ class Day2 extends Puzzle<int> {
   }
 
   @override
-  void parse(List<String> data) {
+  void parse(List<String> data, {int part = 1}) {
     if (data.length > 1) {
       throw ArgumentError(
         'The program should one line, instead it is ${data.length} lines',

@@ -36,7 +36,7 @@ class Day4 extends Puzzle<int> {
   Day4() : super(4, 2026);
 
   @override
-  void parse(List<String> data) {
+  void parse(List<String> data, {int part = 1}) {
     final List<Set<int>> uniques = [];
     codes = List<List<int>>.generate(data.length, (i) {
       final Set<int> chars = {};

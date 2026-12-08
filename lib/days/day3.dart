@@ -210,7 +210,7 @@ class Day3 extends Puzzle<int> {
   late final int size;
 
   @override
-  void parse(List<String> data) {
+  void parse(List<String> data, {int part = 1}) {
     if (data.isEmpty || data.length != data[0].length) {
       throw Exception('The tree grid is empty or not square');
     }

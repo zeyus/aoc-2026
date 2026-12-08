@@ -52,11 +52,12 @@ void main(List<String> arguments) {
       if (day == null) {
         throw FormatException('Invalid day: ${results['day']}');
       }
-      final puzzle = getDay(day);
-      final dataLoader = DataLoader('data', puzzle);
-      final rawData = dataLoader.loadRawData();
-      puzzle.parse(rawData);
-      for (int part = 1; part <= puzzle.parts; part++) {
+      for (int part = 1; part <= getDay(day).parts; part++) {
+        final puzzle = getDay(day);
+        final dataLoader = DataLoader('data', puzzle);
+        final rawData = dataLoader.loadRawData();
+        puzzle.parse(rawData, part: part);
+
         final solution = puzzle.solve(part);
         print('Solution for day $day, part $part: $solution');
       }

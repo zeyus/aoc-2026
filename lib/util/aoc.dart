@@ -6,7 +6,7 @@ abstract class Puzzle<T> {
   final int parts;
 
   Puzzle(this.day, this.year, {this.parts = 2});
-  void parse(List<String> data);
+  void parse(List<String> data, {int part = 1});
   T solve(int part);
 }
 

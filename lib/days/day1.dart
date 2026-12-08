@@ -7,7 +7,7 @@ class Day1 extends Puzzle<int> {
   Day1() : super(1, 2026);
 
   @override
-  void parse(List<String> data) {
+  void parse(List<String> data, {int part = 1}) {
     for (final line in data) {
       final id = int.tryParse(line);
       if (id != null) {

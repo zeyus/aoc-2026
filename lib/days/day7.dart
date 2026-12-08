@@ -33,7 +33,7 @@ class Day7 extends Puzzle<int> {
   Day7() : super(7, 2026);
 
   @override
-  void parse(List<String> data) {
+  void parse(List<String> data, {int part = 1}) {
     final loc = RegExp(r'(\w+) is at (\d+),(\d+)');
     final rel = RegExp(r'(\w+) is ([+-]\d+),([+-]\d+) from (\w+)');
     final between = RegExp(r'(\w+) is between (\w+) and (\w+)');

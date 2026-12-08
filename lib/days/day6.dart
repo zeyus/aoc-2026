@@ -166,7 +166,7 @@ class Day6 extends Puzzle<int> {
   Day6() : super(6, 2026);
 
   @override
-  void parse(List<String> data) {
+  void parse(List<String> data, {int part = 1}) {
     for (final String instruction in data) {
       final nData = instruction.split('-');
       final nid = int.tryParse(nData[0]);
