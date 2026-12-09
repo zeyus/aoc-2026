@@ -23,7 +23,7 @@ Password length: 8
     day8.parse(day8TestData.trim().split('\n'));
     final password = day8.pg.expandSeed();
     expect(password, equals(testPassword));
-    final bufStr = String.fromCharCodes(day8.pg.buf);
+    final bufStr = String.fromCharCodes(day8.pg.buf!);
     expect(day8TestOutput, startsWith(bufStr));
   });
 }

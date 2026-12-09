@@ -9,21 +9,23 @@ class PasswordGenerator {
 
   int get minLength => start + length - 1;
   int get seedLength => seed.length;
-  late final Uint8List buf = Uint8List(minLength);
+  Uint8List? buf;
   // final BytesBuilder bb = BytesBuilder(copy: false);
 
   PasswordGenerator(this.seed, this.start, this.length);
 
-  String expandSeed() {
+  String expandSeed({bool fullLength = true}) {
     int step = 1;
-
+    if (fullLength) {
+      buf = Uint8List(minLength);
+    }
     for (final (i, c) in seed.codeUnits.indexed) {
-      buf[i] = c;
+      buf![i] = c;
     }
     int bbl = seedLength;
     while (bbl < minLength) {
       for (var i = 2 * step - 1; i >= step; i--) {
-        buf[bbl] = buf[i - 1];
+        buf![bbl] = buf![i - 1];
         bbl += 1;
         // adding this is correct
         // but doesn't match example
@@ -33,7 +35,7 @@ class PasswordGenerator {
       // print(String.fromCharCodes(buf));
     }
 
-    return String.fromCharCodes(buf, start - 1);
+    return String.fromCharCodes(buf!, start - 1);
   }
 }
 
@@ -51,7 +53,7 @@ class Day8 extends Puzzle<String> {
     }
     final String seed = data[0].substring(6);
     final int start = int.parse(
-      day == 1
+      part == 1
           ? data[1].substring(16)
           : "100000000000000${data[1].substring(16)}",
     );
@@ -61,7 +63,7 @@ class Day8 extends Puzzle<String> {
 
   @override
   String solve(int part) {
-    if (part == 2) return "Later";
+    if (part == 2) return pg.expandSeed(fullLength: false);
     return pg.expandSeed();
   }
 }

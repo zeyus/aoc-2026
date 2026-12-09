@@ -8,6 +8,7 @@ import 'days/day5.dart';
 import 'days/day6.dart';
 import 'days/day7.dart';
 import 'days/day8.dart';
+import 'days/day9.dart';
 
 Puzzle getDay(int day) {
   switch (day) {
@@ -27,6 +28,8 @@ Puzzle getDay(int day) {
       return Day7();
     case 8:
       return Day8();
+    case 9:
+      return Day9();
     default:
       throw Exception('Puzzle for day $day is not implemented.');
   }

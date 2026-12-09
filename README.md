@@ -32,5 +32,8 @@ Then run `dart run bin/aoc_2026.dart --day X` to get the solution for that day.
 - [Day 8](https://adventofcode.com/2026/day/8): [`lib/days/day8.dart`](lib/days/day8.dart) ★
   - Test (example data): [`test/days/day8_test.dart`](test/days/day8_test.dart)
   - Part 2 blew up my computer :D I know how to address it but no time right now.
+- [Day 8](https://adventofcode.com/2026/day/9): [`lib/days/day9.dart`](lib/days/day9.dart) ★
+  - Test (example data): [`test/days/day9_test.dart`](test/days/day9_test.dart)
+  - Part 2 hasn't been started.
 
 Happy coding :)
