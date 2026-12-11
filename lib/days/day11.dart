@@ -128,6 +128,15 @@ class Day11 extends Puzzle<int> {
     if (part == 1) {
       return BadAcc.acc;
     }
+    // The idea for part 2 -
+    // we could start with the output (2026)
+    // and reverse the ops.
+    // for each conditional, we could create diverging ranges of values
+    // in theory that wouldn't even require too much calculation
+    // and at each split we would end up with a range, each conditional
+    // can be split in 2, but, we would need to merge it at the end of
+    // each run, because otherwise (with the puzzle input of 94 conditional)
+    // we could end up with 2^94 ranges...no bueno
     return 0;
   }
 }
